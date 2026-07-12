@@ -1,0 +1,8 @@
+:root{
+  --primary:#002772;
+  --women:#fde2ff;
+  --men:#d6e6ff;
+  --muted:#dcdcdc;
+}
+body{ font-family: Inter, Poppins, Arial, sans-serif; margin:0; background:#fff; color:#111; }
+a { color:var(--primary); }
