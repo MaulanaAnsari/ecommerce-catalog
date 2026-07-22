@@ -1,6 +1,6 @@
 # Ecommerce Catalog
 
-My personal portfolio website built to showcase my projects, skills, and experiences as Frontend Web Developer and Data Analyst.
+Website ini merupakan hasil akhir dari program project-based internship di Core Initiative sebagai Front End Developer. Pada program ini saya mempelajari cara membangun antarmuka website dengan Vue 3.
 
 ## Features
 
