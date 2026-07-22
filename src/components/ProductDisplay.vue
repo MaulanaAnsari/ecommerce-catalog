@@ -234,7 +234,7 @@ export default {
   padding: 30px;
   background-image: url("../assets/sad-face.png");
   background-size: cover;
-  background-position: center;
+  background-position: left;
   background-repeat: no-repeat;
 }
 

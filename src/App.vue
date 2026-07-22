@@ -1,9 +1,3 @@
-<template>
-  <div class="app" id="app">
-    <ProductDisplay/>
-  </div>
-</template>
-
 <script>
 import ProductDisplay from './components/ProductDisplay.vue'
 
@@ -14,6 +8,12 @@ export default {
   }
 }
 </script> 
+
+<template>
+  <div class="app" id="app">
+    <ProductDisplay/>
+  </div>
+</template>
 
 <style>
 html, body {
